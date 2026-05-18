@@ -1,0 +1,176 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+html,
+body{
+    width:100%;
+    overflow-x:hidden;
+    background:#0f172a;
+    color:white;
+    touch-action:manipulation;
+}
+
+.container{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    flex-wrap:wrap;
+}
+
+.sidebar{
+    width:340px;
+    padding:20px;
+}
+
+h1{
+    margin-bottom:5px;
+    font-size:30px;
+}
+
+.sub{
+    color:#94a3b8;
+    margin-bottom:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:20px;
+}
+
+label{
+    display:block;
+    margin-bottom:10px;
+    color:#cbd5e1;
+}
+
+select,
+button,
+input{
+    width:100%;
+    padding:14px;
+    margin-bottom:12px;
+    border:none;
+    border-radius:12px;
+    font-size:15px;
+}
+
+select,
+input{
+    background:#334155;
+    color:white;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+    transition:0.2s;
+    font-weight:bold;
+}
+
+button:hover{
+    transform:scale(1.02);
+}
+
+.buscar{
+    background:#16a34a;
+}
+
+.grid-container{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    overflow:hidden;
+}
+
+#grid{
+    display:grid;
+    grid-template-columns:repeat(10,55px);
+    gap:5px;
+}
+
+.cell{
+    width:55px;
+    height:55px;
+    background:#1e293b;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.cell:hover{
+    transform:scale(1.05);
+}
+
+.inicio{
+    background:#22c55e;
+}
+
+.fim{
+    background:#f97316;
+}
+
+.obstaculo{
+    background:#ef4444;
+}
+
+.caminho{
+    background:#38bdf8;
+}
+
+.resultado{
+    margin-top:20px;
+    background:#1e293b;
+    padding:20px;
+    border-radius:20px;
+}
+
+pre{
+    white-space:pre-wrap;
+    color:#cbd5e1;
+    line-height:1.5;
+}
+
+@media(max-width:900px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+        padding:15px;
+    }
+
+    .grid-container{
+        width:100%;
+        padding:15px;
+    }
+
+    #grid{
+        width:100%;
+        grid-template-columns:repeat(10,minmax(28px,1fr));
+        gap:3px;
+    }
+
+    .cell{
+        width:100%;
+        height:auto;
+        aspect-ratio:1/1;
+        border-radius:6px;
+    }
+
+    button,
+    select,
+    input{
+        font-size:16px;
+    }
+
+}

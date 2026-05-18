@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+  >
+
+  <title>Busca em Grade IA</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="sidebar">
+
+    <h1>Algoritmos de Busca</h1>
+
+    <p class="sub">
+      Inteligência Artificial • Busca em Grade
+    </p>
+
+    <div class="card">
+
+      <label>Método</label>
+
+      <select id="metodo" onchange="toggleLimite()">
+
+        <option value="a_estrela">A*</option>
+        <option value="amplitude">Amplitude</option>
+        <option value="profundidade">Profundidade</option>
+        <option value="prof_limitada">Prof. Limitada</option>
+        <option value="aprof_iterativo">Aprof. Iterativo</option>
+        <option value="bidirecional">Bidirecional</option>
+        <option value="custo_uniforme">Custo Uniforme</option>
+        <option value="greedy">Greedy</option>
+        <option value="aia_estrela">AIA*</option>
+
+      </select>
+
+      <div id="limiteContainer" style="display:none;">
+
+        <label>Limite de Profundidade</label>
+
+        <input
+          type="number"
+          id="limite"
+          value="10"
+          min="1"
+        >
+
+      </div>
+
+      <button onclick="modoInicio()">
+        Selecionar Início
+      </button>
+
+      <button onclick="modoFim()">
+        Selecionar Destino
+      </button>
+
+      <button onclick="modoObstaculo()">
+        Editar Obstáculos
+      </button>
+
+      <button onclick="limparObstaculos()">
+        Limpar Obstáculos
+      </button>
+
+      <button onclick="resetarMapa()">
+        Resetar Mapa
+      </button>
+
+      <button class="buscar" onclick="buscar()">
+        Executar Busca
+      </button>
+
+    </div>
+
+    <div class="resultado">
+
+      <h2>Resultado</h2>
+
+      <pre id="resultado"></pre>
+
+    </div>
+
+  </div>
+
+  <div class="grid-container">
+
+    <div id="grid"></div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
